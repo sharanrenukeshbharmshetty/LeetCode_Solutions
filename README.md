@@ -1,5 +1,7 @@
 # LeetCode Solutions
 
+[![Repository Integrity Check](https://github.com/sharanrenukeshbharmshetty/LeetCode_Solutions/actions/workflows/ci.yml/badge.svg)](https://github.com/sharanrenukeshbharmshetty/LeetCode_Solutions/actions/workflows/ci.yml)
+
 My solutions to LeetCode algorithmic problems in **Java**, organized with problem numbers and LeetSync problem folders.
 
 **Total Entries:** 57
