@@ -65,3 +65,10 @@ My solutions to LeetCode algorithmic problems in **Java**, organized with proble
 | 3069 | Distribute Elements Into Two Arrays I | JAVA | [3069. Distribute Elements Into Two Arrays I.java](3069.%20Distribute%20Elements%20Into%20Two%20Arrays%20I.java) |
 | 3116 | Kth Smallest Amount With Single Denomination Combination | JAVA | [3116. Kth Smallest Amount With Single Denomination Combination.java](3116.%20Kth%20Smallest%20Amount%20With%20Single%20Denomination%20Combination.java) |
 | 3471 | Find the Largest Almost Missing Integer | JAVA | [3471. Find the Largest Almost Missing Integer.java](3471.%20Find%20the%20Largest%20Almost%20Missing%20Integer.java) |
+
+## Breakdown & CI Checks
+
+* **45** standalone `.java` solution files
+* **3** `.txt` entries
+* **9** LeetSync problem folders (`57` total entries)
+* **CI:** `.github/workflows/ci.yml` verifies that `README.md` and root `.java`/`.txt` files remain non-empty valid UTF-8.
